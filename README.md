@@ -47,6 +47,6 @@ From a clone, run `uv run strava-db`. Keep `.env` and `.strava-token.json` out o
 
 Sync covers gaps of up to **14 days** with a 24-hour overlap. Older edits, late uploads and deletions can be missed. For a full refresh, import a new ZIP. The previous database is backed up automatically.
 
-[Data model and sync details](docs/model.md) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
+[Database architecture](docs/model.md#database-architecture) · [Sync details](docs/model.md#sync-and-recovery) · [Contributing](CONTRIBUTING.md) · [MIT license](LICENSE)
 
 Compatible with Strava. Independent project, unaffiliated with Strava.

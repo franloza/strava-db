@@ -1,6 +1,37 @@
 # Data model
 
-Each database belongs to one athlete. The default schema is the public SQL interface for downstream projects. The `archive` schema is a snapshot, `raw` retains source material and `meta` describes the load.
+## Database architecture
+
+Each database belongs to one athlete. **Build queries and apps against `main`**, the default schema. `FROM activities` and `FROM main.activities` read the same table.
+
+```mermaid
+flowchart LR
+  Z[Strava ZIP] -->|Typed CSVs| A[archive]
+  Z -->|Files and CSV cells| R[raw]
+  Z -->|Device tracks| M[main]
+  A -->|Profile and workouts| M
+  S[Strava API] -->|JSON| R
+  S -->|Incremental updates| M
+  R -->|JSON views| M
+  M -.->|Quality checks| T[meta]
+  T -.->|Sync cursor| S
+```
+
+| Schema | Use it for | When it changes |
+| --- | --- | --- |
+| `main` | Analyze workouts, laps, sensor readings and gear | ZIP import and [API sync](#sync-and-recovery). Weather, tags, media links and messages come from the ZIP only. |
+| `archive` | Inspect the typed export, including goals, challenges and followers | Only when you import a new ZIP. |
+| `raw` | Recover files, inspect original CSV cells or read API payloads | ZIP entries stay fixed until the next import. Sync updates `raw.api`. |
+| `meta` | Look up columns and units, check sync progress or audit data | Import and sync write state. The dictionary and quality views reflect the current database. |
+
+For example, find workouts added since the last export by comparing activity IDs. An API edit to an existing workout keeps its ID.
+
+```sql
+SELECT activity_id, started_at, name
+FROM main.activities
+ANTI JOIN archive.activities USING (activity_id)
+ORDER BY started_at DESC;
+```
 
 ## Find a field
 
