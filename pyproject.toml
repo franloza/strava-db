@@ -1,0 +1,41 @@
+[project]
+name = "strava-db"
+version = "0.1.0"
+description = "Your Strava archive and activity streams in one local DuckDB file."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["strava", "duckdb", "fitness", "data-export"]
+requires-python = ">=3.11"
+dependencies = ["duckdb>=1.4,<2", "fitfast==0.1.0", "numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/franloza/strava-db"
+Issues = "https://github.com/franloza/strava-db/issues"
+
+[project.scripts]
+strava-db = "strava_db.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/strava_db/*.py", "/strava_db/*.sql", "/strava_db/activities.tsv",
+    "/tests/*.py", "/docs/model.md", "/CONTRIBUTING.md", "/.env.example",
+    "/README.md", "/LICENSE", "/pyproject.toml", "/uv.lock",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["strava_db"]
+
+[tool.ruff]
+line-length = 108
+
+[tool.ruff.lint]
+extend-select = ["I", "C4", "B", "UP"]
+
+[dependency-groups]
+# DuckDB 1.x needs pytz when a Python client fetches TIMESTAMPTZ values.
+dev = ["pytz>=2024.1", "ruff>=0.11"]

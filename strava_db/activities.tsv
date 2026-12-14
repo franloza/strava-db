@@ -1,0 +1,104 @@
+activity_id	BIGINT	Activity ID	ID de actividad
+started_at	TIMESTAMPTZ	Activity Date	Fecha de la actividad
+name	VARCHAR	Activity Name	Nombre de la actividad
+sport_type	VARCHAR	Activity Type	Tipo de actividad
+description	VARCHAR	Activity Description	Descripción de la actividad
+display_elapsed_s	INTEGER	Elapsed Time	Tiempo transcurrido
+display_distance	VARCHAR	Distance	Distancia
+display_max_hr_bpm	DOUBLE	Max Heart Rate	Frecuencia cardiaca máxima
+display_effort	DOUBLE	Relative Effort	Esfuerzo Relativo
+display_commute	BOOLEAN	Commute	Desplazamiento
+private_note	VARCHAR	Activity Private Note	Nota privada de actividad
+gear_name	VARCHAR	Activity Gear	Equipamiento de la actividad
+file_path	VARCHAR	Filename	Nombre del archivo
+athlete_weight_kg	DOUBLE	Athlete Weight	Peso del deportista
+bike_weight_kg	DOUBLE	Bike Weight	Peso de la bicicleta
+elapsed_s	INTEGER	Elapsed Time	Tiempo transcurrido
+moving_s	INTEGER	Moving Time	Tiempo en movimiento
+distance_m	DOUBLE	Distance	Distancia
+max_speed_mps	DOUBLE	Max Speed	Velocidad máxima
+avg_speed_mps	DOUBLE	Average Speed	Velocidad promedio
+elevation_gain_m	DOUBLE	Elevation Gain	Desnivel positivo
+elevation_loss_m	DOUBLE	Elevation Loss	Desnivel negativo
+elevation_low_m	DOUBLE	Elevation Low	Desnivel bajo
+elevation_high_m	DOUBLE	Elevation High	Desnivel alto
+max_grade_pct	DOUBLE	Max Grade	Pendiente máxima
+avg_grade_pct	DOUBLE	Average Grade	Pendiente promedio
+avg_positive_grade_pct	DOUBLE	Average Positive Grade	Pendiente positiva promedio
+avg_negative_grade_pct	DOUBLE	Average Negative Grade	Pendiente negativa promedio
+max_cadence	DOUBLE	Max Cadence	Cadencia máx.
+avg_cadence	DOUBLE	Average Cadence	Cadencia promedio
+max_hr_bpm	DOUBLE	Max Heart Rate	Frecuencia cardiaca máxima
+avg_hr_bpm	DOUBLE	Average Heart Rate	Frecuencia cardiaca promedio
+max_power_w	DOUBLE	Max Watts	Vatios máx.
+avg_power_w	DOUBLE	Average Watts	Vatios promedio
+calories_kcal	DOUBLE	Calories	Calorías
+max_temp_c	DOUBLE	Max Temperature	Temperatura máx.
+avg_temp_c	DOUBLE	Average Temperature	Temperatura promedio
+relative_effort	DOUBLE	Relative Effort	Esfuerzo Relativo
+total_work	DOUBLE	Total Work	Trabajo total
+run_count	INTEGER	Number of Runs	Número de carreras
+uphill_s	DOUBLE	Uphill Time	Tiempo en ascenso
+downhill_s	DOUBLE	Downhill Time	Tiempo en descenso
+other_s	DOUBLE	Other Time	Otro tiempo
+perceived_effort	DOUBLE	Perceived Exertion	Esfuerzo Percibido
+workout_type	INTEGER	Type	Tipo
+start_time	VARCHAR	Start Time	Hora de inicio
+weighted_power_w	DOUBLE	Weighted Average Power	Potencia promedio ponderada
+power_count	INTEGER	Power Count	Recuento de potencia
+prefer_perceived	BOOLEAN	Prefer Perceived Exertion	Usar Esfuerzo Percibido
+perceived_effort_score	DOUBLE	Perceived Relative Effort	Esfuerzo Relativo percibido
+commute	BOOLEAN	Commute	Desplazamiento
+total_weight_lifted	DOUBLE	Total Weight Lifted	Peso total levantado
+from_upload	BOOLEAN	From Upload	Desde la carga
+grade_adjusted_distance_m	DOUBLE	Grade Adjusted Distance	Distancia ajustada en pendientes
+weather_epoch	DOUBLE	Weather Observation Time	Hora de observación meteorológica
+weather_code	INTEGER	Weather Condition	Condición meteorológica
+temp_c	DOUBLE	Weather Temperature	Temperatura meteorológica
+feels_like_c	DOUBLE	Apparent Temperature	Temperatura aparente
+dew_point_c	DOUBLE	Dewpoint	Punto de rocío
+humidity	DOUBLE	Humidity	Humedad
+pressure_hpa	DOUBLE	Weather Pressure	Presión meteorológica
+wind_mps	DOUBLE	Wind Speed	Velocidad del viento
+gust_mps	DOUBLE	Wind Gust	Ráfaga de viento
+wind_degrees	DOUBLE	Wind Bearing	Dirección del viento
+precipitation_intensity	DOUBLE	Precipitation Intensity	Intensidad de precipitación
+sunrise_epoch	DOUBLE	Sunrise Time	Hora del amanecer
+sunset_epoch	DOUBLE	Sunset Time	Hora del atardecer
+moon_phase	DOUBLE	Moon Phase	Fase lunar
+bike_id	VARCHAR	Bike	Bicicleta
+equipment_id	VARCHAR	Gear	Equipamiento
+precipitation_probability	DOUBLE	Precipitation Probability	Probabilidad de precipitación
+precipitation_type	INTEGER	Precipitation Type	Tipo de precipitación
+cloud_cover	DOUBLE	Cloud Cover	Nubosidad
+visibility_m	DOUBLE	Weather Visibility	Visibilidad meteorológica
+uv_index	DOUBLE	UV Index	Índice UV
+ozone	DOUBLE	Weather Ozone	Ozono meteorológico
+jump_count	INTEGER	Jump Count	Recuento de saltos
+grit	DOUBLE	Total Grit	Grit total
+flow	DOUBLE	Average Flow	Flow promedio
+flag_code	INTEGER	Flagged	Denunciado
+avg_elapsed_speed_mps	DOUBLE	Average Elapsed Speed	Velocidad promedio durante el tiempo transcurrido
+dirt_distance_m	DOUBLE	Dirt Distance	Distancia en tierra
+explored_distance_m	DOUBLE	Newly Explored Distance	Distancia recientemente explorada
+explored_dirt_distance_m	DOUBLE	Newly Explored Dirt Distance	Distancia en rampas de tierra recientemente explorada
+activity_count	INTEGER	Activity Count	Recuento de actividades
+steps	INTEGER	Total Steps	Total de pasos
+carbon_saved	DOUBLE	Carbon Saved	Ahorro en carbono
+pool_length_m	DOUBLE	Pool Length	Largo de la piscina
+training_load	DOUBLE	Training Load	Carga de entrenamiento
+intensity	DOUBLE	Intensity	Intensidad
+avg_grade_adjusted_speed_mps	DOUBLE	Average Grade Adjusted Pace	Ritmo ajustado en pendientes promedio
+timer_s	DOUBLE	Timer Time	Tiempo cronometrado
+cycles	DOUBLE	Total Cycles	Ciclos en total
+recovery	BOOLEAN	Recovery	Recuperación
+with_pet	BOOLEAN	With Pet	Con mascota
+race	BOOLEAN	Race	Competición
+long_run	BOOLEAN	Long Run	Carrera de larga distancia
+for_cause	BOOLEAN	For A Cause	Por una causa
+with_child	BOOLEAN	With Child	Con niño/a
+downhill_m	DOUBLE	Downhill Distance	Distancia en descenso
+total_sets	INTEGER	Total Sets	Sets totales
+total_reps	INTEGER	Total Reps	Total de repeticiones
+media	VARCHAR	Media	Multimedia
+tags	VARCHAR	Tag	Etiqueta
